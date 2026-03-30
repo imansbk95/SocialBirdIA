@@ -1,0 +1,17 @@
+name: birdx
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - crawl4ai
+    - groq
+    - pandas
+    - google-api-python-client
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - python-dotenv
+    - requests
+    - tqdm
